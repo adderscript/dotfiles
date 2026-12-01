@@ -1,3 +1,4 @@
+
 @import 'colors.css';
 
 * {
@@ -13,36 +14,34 @@ window#waybar {
     min-height: 0;
     margin-bottom: 0px;
 
-    background-color: transparent;
+    background-color: alpha(@background, 0.925);
     color: @foreground;
 }
 
 .modules-left {
     padding: 0px 2px;
-
-    border: 1px solid @green;
-    background-color: alpha(@background, 0.925);
 }
 
 .modules-right {
     padding: 0px 2px;
     padding-left: 8px;
 
-    border: 1px solid @green;
-    background-color: alpha(@background, 0.925);
 }
 
 #mpris {
     padding: 0px 8px;
-
-    border: 1px solid @green;
-    background-color: alpha(@background, 0.925);
 }
 
 #workspaces button {
     margin: 4px;
     padding: 0px 2px;
     color: @yellow;
+}
+
+#workspaces button:hover {
+    background-color: @background-alt;
+    box-shadow: none;
+    text-shadow: none;
 }
 
 #workspaces button.active {
@@ -57,4 +56,14 @@ window#waybar {
 #workspaces button.empty.active {
     background-color: @green;
     color: @background;
+}
+
+tooltip {
+    background-color: @background-alt;
+    border: 1px solid @green;
+    color: @foreground;
+}
+
+tooltip label {
+    color: @foreground;
 }

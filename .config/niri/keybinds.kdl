@@ -1,7 +1,7 @@
 binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
 
-    Mod+Return hotkey-overlay-title="Open terminal" { spawn "alacritty"; }
+    Mod+Return hotkey-overlay-title="Open terminal" { spawn "foot"; }
     Mod+Space hotkey-overlay-title="Run fuzzel" { spawn "fuzzel"; }
     Mod+E hotkey-overlay-title="Open files" { spawn-sh "nautilus -w"; }
     Mod+B hotkey-overlay-title="Open zen" { spawn "zen-browser"; }

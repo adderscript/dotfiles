@@ -4,9 +4,9 @@
     "position": "bottom",
     "height": 16,
     "spacing": 0,
-    "margin": "3px 3px 3px 3px",
-    "exclusive": false,
-    "passthrough": true,
+    "margin": "0px 3px 3px 3px",
+//    "exclusive": false,
+//    "passthrough": true,
     "reload_on_style_change": true,
 
     // Choose the order of the modules

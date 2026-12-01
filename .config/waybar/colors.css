@@ -1,6 +1,25 @@
-@define-color background #222222;
-@define-color foreground #c2c2b0;
+@define-color background #282828;
+@define-color background-alt #32302f;
+@define-color foreground #d4be98;
 
-@define-color green #79814f;
-@define-color yellow #c9a554;
-@define-color orange #bb7643;
+@define-color black #3c3836;
+@define-color red #ea6962;
+@define-color green #a9b665;
+@define-color yellow #d8a657;
+@define-color blue #7daea3;
+@define-color magenta #d3869b;
+@define-color cyan #89b482;
+@define-color white #d4be98;
+
+@define-color bright-black #3c3836;
+@define-color bright-red #ea6962;
+@define-color bright-green #a9b665;
+@define-color bright-yellow #d8a657;
+@define-color bright-blue #7daea3;
+@define-color bright-magenta #d3869b;
+@define-color bright-cyan #89b482;
+@define-color bright-white #d4be98;
+
+@define-color accent @yellow;
+@define-color muted #928374;
+@define-color border #504945;
