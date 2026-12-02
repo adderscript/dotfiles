@@ -3,14 +3,14 @@ $directory$git_branch$git_status$rust$golang$python
 $character"""
 
 [directory]
-style = "#D8A657"
+style = "#79814f"
 format = "[$path]($style) "
 truncation_length = 3
 truncate_to_repo = false
 
 [git_branch]
 symbol = " "
-style = "#D8A657"
+style = "#79814f"
 format = "on[$symbol$branch]($style) "
 
 [git_status]
@@ -33,6 +33,6 @@ style = "#D8A657"
 format = "[$symbol$version]($style) "
 
 [character]
-success_symbol = "[❯](#A9B665)"
+success_symbol = "[❯](#9b8d7f)"
 error_symbol = "[❯](#EA6962)"
 vimcmd_symbol = "[❮](#89B482)"

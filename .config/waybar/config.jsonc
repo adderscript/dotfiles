@@ -11,8 +11,6 @@
     "modules-center": [
     ],
     "modules-right": [
-        "network",
-        "custom/separator",
         "clock",
     ],
 
