@@ -10,26 +10,33 @@ size = 10
 [cursor]
 style = { shape = "Beam", blinking = "On" }
 
+
+[colors]
+
 [colors.primary]
-background = "#222222"
-foreground = "#c2c2b0"
+background = '0x242424'
+foreground = '0xcab591'
 
 [colors.normal]
-black = "#222222"
-red = "#685742"
-green = "#5f875f"
-yellow = "#b36d43"
-blue = "#78824b"
-magenta = "#bb7744"
-cyan = "#c9a554"
-white = "#d7c483"
+black = '0x32302f'
+red = '0xea6962'
+green = '0xa9b665'
+yellow = '0xd8a657'
+blue = '0x7daea3'
+magenta = '0xd3869b'
+cyan = '0x89b482'
+white = '0xd4be98'
 
 [colors.bright]
-black = "#666666"
-red = "#685742"
-green = "#5f875f"
-yellow = "#b36d43"
-blue = "#78824b"
-magenta = "#bb7744"
-cyan = "#c9a554"
-white = "#d7c483"
+black = '0x32302f'
+red = '0xea6962'
+green = '0xa9b665'
+yellow = '0xd8a657'
+blue = '0x7daea3'
+magenta = '0xd3869b'
+cyan = '0x89b482'
+white = '0xd4be98'
+
+[colors.cursor]
+cursor = '0xcab591'
+

@@ -28,15 +28,15 @@ layout {
         on
 
         width 1
-        active-color "#78824b"
-        inactive-color "#43492a"
+        active-color "#9b8d7f"
+        inactive-color "#00000000"
         urgent-color "#9b0000"
     }
 
     shadow {
         on
         softness 10
-        spread 3
+        spread 2
         offset x=0 y=2
         color "#00000099"
     }

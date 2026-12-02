@@ -3,7 +3,6 @@
 * {
     font-family: "JetBrains Mono NF", monospace;
     font-size: 14px;
-    font-weight: bold;
 
     min-height: 20px;
     border-radius: 0px;
@@ -12,49 +11,50 @@
 window#waybar {
     min-height: 0;
     margin-bottom: 0px;
-
-    background-color: transparent;
+    
+    background-color: @background;
     color: @foreground;
 }
 
 .modules-left {
     padding: 0px 2px;
-
-    border: 1px solid @green;
-    background-color: alpha(@background, 0.925);
 }
 
 .modules-right {
     padding: 0px 2px;
     padding-left: 8px;
-
-    border: 1px solid @green;
-    background-color: alpha(@background, 0.925);
-}
-
-#mpris {
-    padding: 0px 8px;
-
-    border: 1px solid @green;
-    background-color: alpha(@background, 0.925);
 }
 
 #workspaces button {
-    margin: 4px;
-    padding: 0px 2px;
-    color: @yellow;
-}
-
-#workspaces button.active {
-    background-color: @green;
-    color: @background;
-}
-
-#workspaces button.empty {
+    margin: 2px 1px;
+    padding: 0 3px 0 2px;
+    min-width: 0px;
+    
     color: @foreground;
 }
 
-#workspaces button.empty.active {
-    background-color: @green;
+#workspaces button.active {
+    background-color: @foreground;
     color: @background;
+    font-weight: bold;
+}
+
+#workspaces button.empty {
+    color: @midground;
+}
+
+#workspaces button.empty.active {
+    background-color: @foreground;
+    color: @background;
+}
+
+#clock,
+#tray,
+#cpu,
+#memory,
+#battery,
+#network,
+#pulseaudio {
+  margin: 0px 3px 0px 0px;
+  padding: 2px 7px 2px 8px;
 }

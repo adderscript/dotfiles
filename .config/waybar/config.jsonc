@@ -1,24 +1,18 @@
-// -*- mode: jsonc -*-
 {
     "layer": "top",
     "position": "bottom",
     "height": 16,
     "spacing": 0,
-    "margin": "3px 3px 3px 3px",
-    "exclusive": false,
-    "passthrough": true,
     "reload_on_style_change": true,
 
-    // Choose the order of the modules
     "modules-left": [
         "niri/workspaces",
     ],
     "modules-center": [
-        "mpris",
     ],
     "modules-right": [
         "network",
-        "battery",
+        "custom/separator",
         "clock",
     ],
 
@@ -37,51 +31,31 @@
             "10": "X"
         }
     },
+    "custom/separator": {
+        "format": "::",
+        "interval": "once",
+    },
     "mpris": {
-        "format": "<span foreground='#bb7643'>{player_icon}</span>  {title}",
+        "format": "{title}",
         "max-length": 40,
-
-        "player-icons": {
-            "default": "",
-            "spotify": "",
-            "firefox": "",
-            "vlc": "󰕼"
-        }
     },
     "clock": {
-        "format": "<span foreground='#bb7643'></span> {:%H:%M} "
+        "format": "{:%a %d %B :: %H:%M}"
     },
     "battery": {
-        "interval": 60,
+        "format": "bat {capacity}%",
+        "interval": 5,
         "states": {
-            "warning": 30,
-            "critical": 15
+              "warning": 20,
+              "critical": 10
         },
-        "format": "<span foreground='#bb7643'>{icon}</span> {capacity}%  ",
-        "format-full": "<span foreground='#bb7643'>{icon}</span> {capacity}%  ",
-        "format-charging": "<span foreground='#bb7643'></span> {capacity}%  ",
-        "format-plugged": "<span foreground='#bb7643'></span>  ",
-        "format-alt": "<span foreground='#bb7643'>{icon}</span> {time}  ",
-        "tooltip-format": "{timeTo}\n\n󰠠  Usage: {power:0.1f}W\n󱤅  Condition: {health}%\n󱍸  Total: {cycles} cycles  ",
-        "format-icons": {
-            "default": [
-                "󰂎",
-                "󰁺",
-                "󰁻",
-                "󰁼",
-                "󰁽",
-                "󰁾",
-                "󰁿",
-                "󰂀",
-                "󰂁",
-                "󰂂",
-                "󰁹"
-            ]
-        }
-    },
+        "tooltip": false
+  },
     "network": {
-        "max-length": 9,
-        "format": "<span foreground='#bb7643'></span>  up  ",
-        "format-disconnected": "  Down  "
+        "format-wifi": "wifi {bandwidthDownBits}",
+        "format-ethernet": "eth {bandwidthDownBits}",
+        "format-disconnected": "no network",
+        "interval": 5,
+        "tooltip": false
     },
 }

@@ -1,9 +1,38 @@
-add_newline = false
-
 format = """
-$directory\
-"""
+$directory$git_branch$git_status$rust$golang$python
+$character"""
 
 [directory]
-format = '[\[$path\]━━ ━ ](bold #c9a554)'
-truncation_length = 5
+style = "#D8A657"
+format = "[$path]($style) "
+truncation_length = 3
+truncate_to_repo = false
+
+[git_branch]
+symbol = " "
+style = "#D8A657"
+format = "on[$symbol$branch]($style) "
+
+[git_status]
+style = "#EA6962"
+format = "[$all_status$ahead_behind]($style) "
+
+[rust]
+symbol = "rust "
+style = "#E78A4E"
+format = "via [$symbol$version]($style) "
+
+[golang]
+symbol = "go "
+style = "#89B482"
+format = "[$symbol$version]($style) "
+
+[python]
+symbol = "py "
+style = "#D8A657"
+format = "[$symbol$version]($style) "
+
+[character]
+success_symbol = "[❯](#A9B665)"
+error_symbol = "[❯](#EA6962)"
+vimcmd_symbol = "[❮](#89B482)"
