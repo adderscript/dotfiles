@@ -1,4 +1,4 @@
-alias ls="ls --color=auto"
+alias ls="lsd"
 
 autoload -U compinit && compinit
 
